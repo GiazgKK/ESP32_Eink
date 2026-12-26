@@ -1,0 +1,13 @@
+# KiCad temporary & lock files
+*~*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.bak
+*.log
+*.tmp
+
+# Local agent/skill workspace files
+.agents/
+.claude/
+.cursor/
