@@ -11,7 +11,10 @@ Bo mạch phát triển **ESP32-WROOM-32E** tích hợp sẵn cổng **FPC 24-pi
 - **Nạp & Debug qua USB-C:**
   - Cổng **USB Type-C** có bảo vệ ESD (`USBLC6-2SC6`).
   - IC chuyển đổi USB-UART **CH340C** kèm mạch **Auto-Reset** (`S8050` x2) và nút nhấn `EN` / `BOOT`.
-- **Nguồn:** Hạ áp tuyến tính **LM1117S-3.3** (`5V` → `3.3V`).
+- **Nguồn & Sạc Pin Li-ion:**
+  - Mạch sạc pin Li-ion / 18650 1S dùng **TP4056** (`ESOP-8`, kèm 2 LED báo sạc/đầy).
+  - Mạch tự động chuyển nguồn USB / Pin (**Power-Path**) dùng P-MOSFET **AO3401A** + diode Schottky **1N5819**.
+  - Ổn áp LDO dòng tĩnh thấp **AP2112K-3.3** (`VSYS` → `+3.3V`, `600mA`).
 - **Mở rộng GPIO:** Hai hàng header ở hai bên cạnh bo hỗ trợ hàn chân rào `2.54mm` và hàn dán cạnh bo.
 
 ## Sơ đồ nguyên lý (Schematic)
