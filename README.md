@@ -21,7 +21,13 @@ Bo mạch phát triển **ESP32-WROOM-32E** tích hợp sẵn cổng **FPC 24-pi
 
 ![ESP32_Eink Schematic](docs/ESP32_Eink.svg)
 
+## Hình ảnh PCB (3D Render)
+
+| Mặt trước (Top) | Mặt sau (Bottom) |
+| :---: | :---: |
+| ![ESP32_Eink PCB Top](docs/ESP32_Eink_pcb_top.png) | ![ESP32_Eink PCB Bottom](docs/ESP32_Eink_pcb_bottom.png) |
+
 ## Cấu trúc thư mục
 
-- `ESP32_Eink/` — File dự án KiCad (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) và thư viện footprint tùy chỉnh `Giang_custom_footprint.pretty/L_CD54.kicad_mod`.
-- `docs/` — Hình ảnh sơ đồ nguyên lý xuất từ KiCad.
+- `ESP32_Eink/` — File dự án KiCad (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) và thư viện footprint tùy chỉnh `Giang_custom_footprint.pretty/`.
+- `docs/` — Hình ảnh sơ đồ nguyên lý (`.svg`) và ảnh 3D PCB (`.png`) xuất từ KiCad.
