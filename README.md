@@ -21,6 +21,12 @@ Bo mạch phát triển **ESP32-WROOM-32E** tích hợp sẵn cổng **FPC 24-pi
 
 ![ESP32_Eink Schematic](docs/ESP32_Eink.svg)
 
+## Hình ảnh PCB (2D — PCB Editor)
+
+| Tắt lớp Zone (Tracks & Pads) | Phủ đồng đầy đủ (Filled Zones) |
+| :---: | :---: |
+| ![ESP32_Eink PCB 2D No Zone](docs/ESP32_Eink_pcb_2d_nozone.svg) | ![ESP32_Eink PCB 2D Filled](docs/ESP32_Eink_pcb_2d_filled.svg) |
+
 ## Hình ảnh PCB (3D Render)
 
 | Mặt trước (Top) | Mặt sau (Bottom) |
